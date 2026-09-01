@@ -1,4 +1,4 @@
-import { Briefcase, Check, Clock, FileText, User, Calendar } from "lucide-react";
+import { Briefcase, Check, Clock, User } from "lucide-react";
 
 export default function MyCase({ language }) {
   const steps = [

@@ -1,348 +1,147 @@
-export default function Home({ language }) {
+import { Link } from "react-router-dom";
+import {
+  ArrowRight,
+  BadgeCheck,
+  Clock3,
+  FileCheck2,
+  Handshake,
+  HomeIcon,
+  MapPin,
+  MessageCircle,
+  Phone,
+  ShieldCheck,
+} from "lucide-react";
+import WhyChooseUs from "../components/WhyChooseUs";
 
-const services = [
-  language === "en" ? "Buy a Home" : "Comprar Casa",
-  language === "en" ? "Sell Your Property" : "Vender Propiedad",
-  language === "en" ? "Mortgage & Financing" : "Hipoteca y Financiamiento",
-  language === "en" ? "Refinance" : "Refinanciamiento",
-  language === "en" ? "Foreclosure Assistance" : "Asistencia Foreclosure",
-  language === "en" ? "Legal Services" : "Servicios Legales",
-  language === "en" ? "Investment Properties" : "Propiedades de Inversión",
-  language === "en" ? "Credit Improvement" : "Mejora de Crédito",
-];
+export default function Home({ language }) {
+  const isES = language === "es";
+  const trustItems = [
+    { icon: BadgeCheck, en: "Reliable Service", es: "Servicio confiable" },
+    { icon: ShieldCheck, en: "Quality Work", es: "Trabajo de calidad" },
+    { icon: Clock3, en: "Fast Response", es: "Respuesta rápida" },
+    { icon: MapPin, en: "Local Service", es: "Servicio local" },
+    { icon: FileCheck2, en: "Free Estimates", es: "Estimados gratis" },
+  ];
+  const services = [
+    { en: "Buying & Selling", es: "Compra y venta", textEn: "Guidance for buyers and sellers through each step of the real estate process.", textEs: "Orientación para compradores y vendedores durante cada paso del proceso inmobiliario." },
+    { en: "Mortgage & Refinance", es: "Hipoteca y refinanciamiento", textEn: "Support understanding mortgage and refinance options for your goals.", textEs: "Apoyo para entender opciones de hipoteca y refinanciamiento según sus metas." },
+    { en: "Foreclosure Assistance", es: "Asistencia con foreclosure", textEn: "Clear support to help homeowners understand the options available to them.", textEs: "Apoyo claro para ayudar a propietarios a entender sus opciones disponibles." },
+    { en: "Legal & Document Support", es: "Apoyo legal y documental", textEn: "Help coordinating document services and appropriate legal referrals.", textEs: "Ayuda coordinando servicios de documentos y referidos legales apropiados." },
+    { en: "Investment Properties", es: "Propiedades de inversión", textEn: "Practical guidance for evaluating real estate investment opportunities.", textEs: "Orientación práctica para evaluar oportunidades de inversión inmobiliaria." },
+    { en: "Credit & Financial Guidance", es: "Orientación financiera y de crédito", textEn: "Support understanding the financial steps connected to your housing goals.", textEs: "Apoyo para entender los pasos financieros relacionados con sus metas de vivienda." },
+  ];
+  const steps = [
+    { en: "Tell Us What You Need", es: "Díganos qué necesita", icon: MessageCircle },
+    { en: "Get Your Estimate", es: "Reciba su estimado", icon: FileCheck2 },
+    { en: "We Get the Job Done", es: "Realizamos el trabajo", icon: Handshake },
+  ];
 
   return (
-    <main className="bg-white">
-      {/* HERO */}
-      <section className="relative min-h-[620px] overflow-hidden border-b-4 border-yellow-500">
-        <div className="absolute inset-0 bg-gradient-to-r from-white via-white/95 to-transparent z-10"></div>
-        <div className="absolute inset-0 bg-[url('/hero-home.jpg')] bg-cover bg-center"></div>
-
-        <div className="relative z-20 max-w-7xl mx-auto px-6 py-24">
-          <p className="text-5xl italic text-yellow-600 mb-2">United</p>
-
-          <h1 className="text-6xl md:text-8xl font-bold leading-tight text-black max-w-5xl">
-            {language === "en"
-              ? "HOME SERVICES SOLUTIONS"
-              : "SOLUCIONES PARA EL HOGAR"}
-          </h1>
-
-          <h2 className="mt-4 text-2xl tracking-wide text-black">
-            {language === "en"
-              ? "YOUR COMPLETE TEAM. YOUR BEST MOVE."
-              : "SU EQUIPO COMPLETO. SU MEJOR DECISIÓN."}
-          </h2>
-
-          <p className="mt-6 text-lg text-gray-700 max-w-xl">
-            {language === "en"
-  ? "We provide full-service real estate, mortgage, foreclosure assistance, and legal solutions to help you achieve your goals with confidence."
-  : "Brindamos servicios de bienes raíces, hipotecas, asistencia en foreclosure y soluciones legales para ayudarle a lograr sus metas con confianza."}
-          </p>
-
-          <div className="mt-8 flex flex-wrap gap-5">
-            <button className="bg-yellow-500 text-black px-8 py-4 font-bold rounded hover:bg-yellow-400">
-              {language === "en" ? "GET STARTED" : "COMENZAR"}
-            </button>
-
-            <button className="bg-black text-white px-8 py-4 font-bold rounded hover:bg-gray-900">
-              {language === "en" ? "OUR SERVICES" : "SERVICIOS"}
-            </button>
-
-            <button className="border border-yellow-600 text-black px-8 py-4 font-bold rounded hover:bg-yellow-50">
-              {language === "en" ? "CLIENT PORTAL" : "PORTAL CLIENTE"}
-            </button>
-          </div>
-
-          <div className="mt-10 flex flex-wrap gap-10 text-black font-bold">
-            <span>👥 {language === "en" ? "EXPERT TEAM" : "EQUIPO EXPERTO"}</span>
-            <span>⚡ {language === "en" ? "FAST PROCESS" : "PROCESO RÁPIDO"}</span>
-            <span>🛡️ {language === "en" ? "TRUSTED RESULTS" : "RESULTADOS CONFIABLES"}</span>
+    <main className="bg-white text-gray-950 pb-20 md:pb-0">
+      <section className="relative min-h-[620px] flex items-center overflow-hidden border-b-4 border-yellow-500">
+        <img src="/house.jpg" alt="Home in New York" className="absolute inset-0 w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black via-black/85 to-black/25" />
+        <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 py-20 sm:py-28">
+          <div className="max-w-3xl text-white">
+            <p className="text-yellow-400 font-bold uppercase tracking-[0.2em] text-sm sm:text-base mb-4">{isES ? "Servicios profesionales en New York" : "Professional Services in New York"}</p>
+            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold leading-[1.05]">{isES ? "Soluciones confiables para su hogar" : "Reliable Solutions for Your Home"}</h1>
+            <p className="mt-6 text-lg sm:text-xl text-gray-200 max-w-2xl leading-relaxed">{isES ? "Apoyo claro y profesional para bienes raíces, hipotecas y las necesidades de su hogar." : "Clear, professional support for real estate, mortgages, and your home service needs."}</p>
+            <div className="mt-8 flex flex-col sm:flex-row gap-3">
+              <Link to="/contact" className="inline-flex items-center justify-center gap-2 bg-yellow-500 text-black px-7 py-4 rounded-md font-bold hover:bg-yellow-400 transition-colors">
+                {isES ? "Obtenga un estimado gratis" : "Get a Free Estimate"}<ArrowRight size={19} />
+              </Link>
+              <a href="tel:3472344706" className="inline-flex items-center justify-center gap-2 border-2 border-white text-white px-7 py-4 rounded-md font-bold hover:bg-white hover:text-black transition-colors">
+                <Phone size={19} />{isES ? "Llame ahora" : "Call Now"}
+              </a>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* SERVICES */}
-<section className="py-20 bg-white">
-  <div className="max-w-7xl mx-auto px-6">
-    <div className="text-center mb-14">
-      <h2 className="text-5xl font-bold text-black">
-        {language === "en" ? "OUR SERVICES" : "NUESTROS SERVICIOS"}
-      </h2>
-      <div className="w-24 h-1 bg-yellow-500 mx-auto mt-4"></div>
-    </div>
+      <section className="border-b border-gray-200 bg-white" aria-label={isES ? "Razones para confiar" : "Reasons to trust us"}>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-7 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-5">
+          {trustItems.map(({ icon: Icon, en, es }) => (
+            <div key={en} className="flex items-center gap-3 font-bold text-sm sm:text-base"><Icon className="text-yellow-600 shrink-0" size={24} aria-hidden="true" /><span>{isES ? es : en}</span></div>
+          ))}
+        </div>
+      </section>
 
-   <div className="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-8 gap-2">
-  {services.map((service, index) => (
-    <div
-      key={index}
-      className="rounded-xl bg-white p-4 text-center shadow-md hover:-translate-y-1 hover:shadow-xl transition duration-300"
-    >
-      <div className="w-16 h-16 rounded-full bg-yellow-500 mx-auto mb-6"></div>
-
-      <h3 className="font-bold text-[14px] text-black mb-4 uppercase min-h-[60px] flex items-center justify-center text-center">
-        {service}
-      </h3>
-
-      <p className="text-gray-600 text-sm mb-6 min-h-[90px] flex items-center justify-center text-center">
-        {language === "en"
-          ? "Professional support for your needs."
-          : "Asistencia profesional para sus necesidades."}
-      </p>
-
-      <button className="mt-5 text-yellow-600 font-semibold text-[11px] whitespace-nowrap">
-        {language === "en" ? "LEARN MORE" : "MAS INFORMACION"}
-      </button>
-    </div>
-  ))}
-</div>
-    </div>
-
-</section>
-
-      {/* PROCESS */}
-<section className="bg-black text-white py-0">
-  <div className="max-w-7xl mx-auto grid lg:grid-cols-4">
-
-    <div className="bg-black p-8">
-      <h2 className="text-3xl font-bold text-yellow-500 mb-6">
-        {language === "en"
-          ? "WE MAKE THE PROCESS SIMPLE"
-          : "HACEMOS EL PROCESO SIMPLE"}
-      </h2>
-
-      {[
-        "Consultation",
-        "Plan & Strategy",
-        "Documents & Approval",
-        "Process & Review",
-        "Closing",
-      ].map((step, index) => (
-        <div key={step} className="flex gap-3 mb-4">
-          <div className="w-7 h-7 bg-yellow-500 text-black rounded-full flex items-center justify-center font-bold text-sm">
-            {index + 1}
+      <section className="py-16 sm:py-24" id="services">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="max-w-2xl mb-12">
+            <p className="text-yellow-700 font-bold uppercase tracking-[0.2em] text-sm">{isES ? "Servicios" : "Our Services"}</p>
+            <h2 className="text-3xl sm:text-5xl font-bold mt-3">{isES ? "Cómo podemos ayudarle" : "How we can help"}</h2>
+            <p className="mt-4 text-gray-600 text-lg">{isES ? "Soluciones prácticas con comunicación clara en cada paso." : "Practical solutions with clear communication at every step."}</p>
           </div>
-          <div>
-            <h3 className="font-bold text-sm">{step}</h3>
-            <p className="text-gray-300 text-xs">
-              We guide you step by step.
-            </p>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {services.map((service) => (
+              <article key={service.en} className="rounded-xl border border-gray-200 p-6 sm:p-7 shadow-sm hover:shadow-md transition-shadow flex flex-col">
+                <div className="h-12 w-12 rounded-full bg-yellow-100 text-yellow-700 flex items-center justify-center mb-5"><HomeIcon size={24} aria-hidden="true" /></div>
+                <h3 className="text-xl font-bold">{isES ? service.es : service.en}</h3>
+                <p className="text-gray-600 leading-relaxed mt-3 flex-1">{isES ? service.textEs : service.textEn}</p>
+                <Link to="/contact" className="inline-flex items-center gap-2 mt-6 font-bold text-yellow-700 hover:text-black transition-colors">{isES ? "Obtenga un estimado" : "Get an Estimate"}<ArrowRight size={18} /></Link>
+              </article>
+            ))}
           </div>
         </div>
-      ))}
-    </div>
+      </section>
 
-    <div className="bg-gray-900 min-h-[420px]">
-      <img
-        src="/house.jpg"
-        alt="House"
-        className="w-full h-full object-cover"
-      />
-    </div>
-
-    <div className="bg-white text-black p-8">
-      <h2 className="text-2xl font-bold text-yellow-600 mb-4">
-        {language === "en" ? "START YOUR JOURNEY TODAY" : "COMIENCE HOY"}
-      </h2>
-
-      <input className="border p-3 rounded w-full mb-3" placeholder="Full Name" />
-      <input className="border p-3 rounded w-full mb-3" placeholder="Phone Number" />
-      <input className="border p-3 rounded w-full mb-3" placeholder="Email Address" />
-      <textarea className="border p-3 rounded w-full mb-3" rows="4" placeholder="How can we help you?" />
-
-      <button className="w-full bg-yellow-500 text-black font-bold py-3 rounded">
-        {language === "en" ? "SUBMIT REQUEST" : "ENVIAR SOLICITUD"}
-      </button>
-    </div>
-
-    <div className="bg-black p-6 flex flex-col gap-4">
-      {["INTAKE FORMS", "UPLOAD DOCUMENTS", "SCHEDULE APPOINTMENT"].map((item) => (
-        <div key={item} className="border border-yellow-500 p-4">
-          <h3 className="text-yellow-500 font-bold mb-2">{item}</h3>
-          <p className="text-sm text-gray-300">
-            Start your process online.
-          </p>
+      <section className="bg-stone-100 py-16 sm:py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="text-center max-w-2xl mx-auto mb-12">
+            <p className="text-yellow-700 font-bold uppercase tracking-[0.2em] text-sm">{isES ? "Cómo funciona" : "How It Works"}</p>
+            <h2 className="text-3xl sm:text-4xl font-bold mt-3">{isES ? "Tres pasos sencillos" : "Three simple steps"}</h2>
+          </div>
+          <div className="grid md:grid-cols-3 gap-6">
+            {steps.map(({ en, es, icon: Icon }, index) => (
+              <div key={en} className="bg-white rounded-xl p-7 border border-gray-200 text-center">
+                <div className="mx-auto h-14 w-14 rounded-full bg-black text-yellow-400 flex items-center justify-center mb-5"><Icon size={26} /></div>
+                <p className="text-yellow-700 font-bold text-sm">{isES ? "PASO" : "STEP"} {index + 1}</p>
+                <h3 className="text-xl font-bold mt-2">{isES ? es : en}</h3>
+              </div>
+            ))}
+          </div>
         </div>
-      ))}
-    </div>
+      </section>
 
-  </div>
+      <WhyChooseUs language={language} />
 
-  </section>
+      <section className="grid lg:grid-cols-2 bg-stone-100">
+        <div className="min-h-[360px] lg:min-h-[480px]"><img src="/ciudad.jpg" alt="New York City" className="w-full h-full object-cover" /></div>
+        <div className="px-4 sm:px-10 lg:px-16 py-14 lg:py-20 flex items-center">
+          <div className="max-w-xl">
+            <p className="text-yellow-700 font-bold uppercase tracking-[0.2em] text-sm">{isES ? "Servicio local" : "Local Service"}</p>
+            <h2 className="text-3xl sm:text-4xl font-bold mt-3">{isES ? "Aquí para ayudarle a avanzar" : "Here to help you move forward"}</h2>
+            <p className="text-gray-600 text-lg leading-relaxed mt-5">{isES ? "United Home Services atiende a familias, propietarios, compradores e inversionistas en New York con atención profesional y comunicación clara." : "United Home Services supports families, homeowners, buyers, and investors in New York with professional attention and clear communication."}</p>
+            <Link to="/about" className="inline-flex items-center gap-2 mt-7 font-bold text-yellow-700 hover:text-black">{isES ? "Conozca más sobre nosotros" : "Learn More About Us"}<ArrowRight size={18} /></Link>
+          </div>
+        </div>
+      </section>
 
-{/* STATS */}
-<section className="bg-black text-white border-t border-yellow-500 border-b border-yellow-500 py-8">
-  <div className="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <section className="py-16 sm:py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="rounded-xl border border-gray-200 p-7 sm:p-10 text-center max-w-3xl mx-auto">
+            <p className="text-yellow-700 font-bold uppercase tracking-[0.2em] text-sm">{isES ? "Opiniones de clientes" : "Customer Reviews"}</p>
+            <h2 className="text-2xl sm:text-3xl font-bold mt-3">{isES ? "Experiencias reales próximamente" : "Real customer feedback coming soon"}</h2>
+            <p className="text-gray-600 mt-3">{isES ? "Publicaremos opiniones verificadas cuando estén disponibles." : "Verified customer feedback will be shared here when available."}</p>
+          </div>
+        </div>
+      </section>
 
-    <div>
-      <h3 className="text-4xl font-bold text-yellow-500">1000+</h3>
-      <p className="text-sm uppercase">Families Helped</p>
-    </div>
+      <section className="bg-yellow-500 py-14 sm:py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div><h2 className="text-3xl sm:text-5xl font-bold">{isES ? "¿Necesita ayuda con su hogar?" : "Need Help With Your Home?"}</h2><p className="text-lg mt-3">{isES ? "Cuéntenos qué necesita y conversemos sobre el próximo paso." : "Tell us what you need and let’s discuss the next step."}</p></div>
+          <div className="flex flex-col sm:flex-row gap-3 shrink-0">
+            <Link to="/contact" className="bg-black text-white px-7 py-4 rounded-md font-bold text-center hover:bg-gray-900">{isES ? "Estimado gratis" : "Get a Free Estimate"}</Link>
+            <a href="tel:3472344706" className="border-2 border-black text-black px-7 py-4 rounded-md font-bold text-center hover:bg-white">{isES ? "Llame ahora" : "Call Now"}</a>
+          </div>
+        </div>
+      </section>
 
-    <div>
-      <h3 className="text-4xl font-bold text-yellow-500">500+</h3>
-      <p className="text-sm uppercase">Homes Sold</p>
-    </div>
-
-    <div>
-      <h3 className="text-4xl font-bold text-yellow-500">15+</h3>
-      <p className="text-sm uppercase">Years Experience</p>
-    </div>
-
-    <div>
-      <h3 className="text-4xl font-bold text-yellow-500">5 Star</h3>
-      <p className="text-sm uppercase">Client Rating</p>
-    </div>
-
-  </div>
-</section>
-
-{/* PORTAL CARDS */}
-<section className="bg-white py-16">
-  <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-5 gap-6 text-center">
-
-    <div className="bg-white shadow-lg rounded-xl p-8">
-      <div className="w-16 h-16 rounded-full border border-yellow-500 mx-auto mb-5"></div>
-
-      <h3 className="font-bold text-black mb-3">
-        INTAKE FORMS
-      </h3>
-
-      <p className="text-gray-600 text-sm mb-5">
-        Start your process by completing the right intake form for your needs.
-      </p>
-
-      <button className="bg-yellow-500 text-black px-6 py-3 rounded font-bold text-sm">
-        START NOW
-      </button>
-    </div>
-
-    <div className="bg-white shadow-lg rounded-xl p-8">
-      <div className="w-16 h-16 rounded-full border border-yellow-500 mx-auto mb-5"></div>
-
-      <h3 className="font-bold text-black mb-3">
-        UPLOAD DOCUMENTS
-      </h3>
-
-      <p className="text-gray-600 text-sm mb-5">
-        Securely upload your documents directly to our platform.
-      </p>
-
-      <button className="bg-yellow-500 text-black px-6 py-3 rounded font-bold text-sm">
-        UPLOAD NOW
-      </button>
-    </div>
-
-    <div className="bg-white shadow-lg rounded-xl p-8">
-      <div className="w-16 h-16 rounded-full border border-yellow-500 mx-auto mb-5"></div>
-
-      <h3 className="font-bold text-black mb-3">
-        AGREEMENTS
-      </h3>
-
-      <p className="text-gray-600 text-sm mb-5">
-        Review and sign your agreements online easily and securely.
-      </p>
-
-      <button className="bg-yellow-500 text-black px-6 py-3 rounded font-bold text-sm">
-        VIEW AGREEMENTS
-      </button>
-    </div>
-
-    <div className="bg-white shadow-lg rounded-xl p-8">
-      <div className="w-16 h-16 rounded-full border border-yellow-500 mx-auto mb-5"></div>
-
-      <h3 className="font-bold text-black mb-3">
-        SCHEDULE APPOINTMENT
-      </h3>
-
-      <p className="text-gray-600 text-sm mb-5">
-        Book an appointment with our team at a time that works for you.
-      </p>
-
-      <button className="bg-yellow-500 text-black px-6 py-3 rounded font-bold text-sm">
-        BOOK NOW
-      </button>
-    </div>
-
-    <div className="bg-white shadow-lg rounded-xl p-8">
-      <div className="w-16 h-16 rounded-full border border-yellow-500 mx-auto mb-5"></div>
-
-      <h3 className="font-bold text-black mb-3">
-        CLIENT PORTAL
-      </h3>
-
-      <p className="text-gray-600 text-sm mb-5">
-        Access your dashboard to track your case and documents.
-      </p>
-
-      <button className="bg-yellow-500 text-black px-6 py-3 rounded font-bold text-sm">
-        LOGIN
-      </button>
-    </div>
-
-  </div>
-</section>
-
-{/* FOOTER */}
-<footer className="bg-black text-white py-12 border-t border-yellow-500">
-  <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-10">
-
-    <div>
-      <h3 className="text-yellow-500 text-2xl font-bold mb-4">
-        United Home Services
-      </h3>
-
-      <p className="text-gray-400">
-        Your complete real estate and multiservices team.
-      </p>
-    </div>
-
-    <div>
-      <h4 className="text-yellow-500 font-bold mb-4">
-        QUICK LINKS
-      </h4>
-
-      <ul className="space-y-2 text-gray-300">
-        <li>Home</li>
-        <li>Services</li>
-        <li>Client Portal</li>
-        <li>Resources</li>
-        <li>About Us</li>
-        <li>Contact</li>
-      </ul>
-    </div>
-
-    <div>
-      <h4 className="text-yellow-500 font-bold mb-4">
-        CONTACT US
-      </h4>
-
-      <ul className="space-y-2 text-gray-300">
-        <li>347-234-4706</li>
-        <li>unitedhomeservicesny@gmail.com</li>
-        <li>Brooklyn, New York</li>
-      </ul>
-    </div>
-
-    <div>
-      <h4 className="text-yellow-500 font-bold mb-4">
-        HOURS
-      </h4>
-
-      <ul className="space-y-2 text-gray-300">
-        <li>Monday - Friday</li>
-        <li>9:00 AM - 6:00 PM</li>
-        <li>Saturday</li>
-        <li>10:00 AM - 3:00 PM</li>
-      </ul>
-    </div>
-
-  </div>
-
-  <div className="border-t border-gray-800 mt-10 pt-6 text-center text-gray-500 text-sm">
-    © 2026 United Home Services. All Rights Reserved.
-  </div>
-</footer>
+      <div className="fixed md:hidden bottom-0 inset-x-0 z-50 bg-black border-t border-yellow-500 p-3 grid grid-cols-2 gap-3 shadow-2xl">
+        <a href="tel:3472344706" className="flex items-center justify-center gap-2 border border-yellow-500 text-yellow-400 rounded-md py-3 font-bold"><Phone size={18} />{isES ? "Llamar" : "Call Now"}</a>
+        <Link to="/contact" className="flex items-center justify-center bg-yellow-500 text-black rounded-md py-3 font-bold">{isES ? "Estimado" : "Get Estimate"}</Link>
+      </div>
     </main>
   );
 }

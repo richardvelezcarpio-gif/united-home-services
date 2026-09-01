@@ -6,7 +6,8 @@ import Header from "./components/Header";
 
 
 import Home from "./pages/Home";
-import Services from "./pages/Services";
+import PublicServices from "./pages/PublicServices";
+import ServiceDetail from "./pages/ServiceDetail";
 import ClientPortal from "./pages/ClientPortal";
 import UploadDocuments from "./pages/UploadDocuments";
 import Appointments from "./pages/Appointments";
@@ -14,9 +15,10 @@ import Messages from "./pages/Messages";
 import Payments from "./pages/Payments";
 import MyProfile from "./pages/MyProfile";
 import MyCase from "./pages/MyCase";
-import Agreements from "./pages/Agreements";
 import Forms from "./pages/Forms";
 import Resources from "./pages/Resources";
+import About from "./pages/About";
+import Contact from "./pages/Contact";
 import Login from "./pages/Login";
 import Footer from "./components/Footer";
 import ProtectedRoute from "./components/ProtectedRoute";
@@ -25,6 +27,7 @@ import ForgotPassword from "./pages/ForgotPassword";
 import AdminPanel from "./pages/AdminPanel";
 import MyDocuments from "./pages/MyDocuments";
 import UpdatePassword from "./pages/UpdatePassword";
+import WhatsAppButton from "./components/WhatsAppButton";
 
 function App() {
   const [language, setLanguage] = useState("en");
@@ -46,7 +49,12 @@ function App() {
 
         <Route
           path="/services"
-          element={<Services language={language} />}
+          element={<PublicServices language={language} />}
+        />
+
+        <Route
+          path="/services/:serviceSlug"
+          element={<ServiceDetail language={language} />}
         />
 
     <Route
@@ -122,6 +130,10 @@ function App() {
 
 <Route path="/resources" element={<Resources language={language} />} />
 
+<Route path="/about" element={<About language={language} />} />
+
+<Route path="/contact" element={<Contact language={language} />} />
+
 <Route
   path="/login"
   element={<Login />}
@@ -170,6 +182,7 @@ function App() {
 />
 
       </Routes>
+      <WhatsAppButton />
       <Footer language={language} />
         </>
   );
