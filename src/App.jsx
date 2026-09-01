@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { lazy, Suspense, useState } from "react";
 import { Routes, Route } from "react-router-dom";
 
 import TopBar from "./components/TopBar";
@@ -8,26 +8,27 @@ import Header from "./components/Header";
 import Home from "./pages/Home";
 import PublicServices from "./pages/PublicServices";
 import ServiceDetail from "./pages/ServiceDetail";
-import ClientPortal from "./pages/ClientPortal";
-import UploadDocuments from "./pages/UploadDocuments";
-import Appointments from "./pages/Appointments";
-import Messages from "./pages/Messages";
-import Payments from "./pages/Payments";
-import MyProfile from "./pages/MyProfile";
-import MyCase from "./pages/MyCase";
-import Forms from "./pages/Forms";
 import Resources from "./pages/Resources";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
-import Login from "./pages/Login";
 import Footer from "./components/Footer";
-import ProtectedRoute from "./components/ProtectedRoute";
-import Register from "./pages/Register";
-import ForgotPassword from "./pages/ForgotPassword";
-import AdminPanel from "./pages/AdminPanel";
-import MyDocuments from "./pages/MyDocuments";
-import UpdatePassword from "./pages/UpdatePassword";
 import WhatsAppButton from "./components/WhatsAppButton";
+
+const ProtectedRoute = lazy(() => import("./components/ProtectedRoute"));
+const ClientPortal = lazy(() => import("./pages/ClientPortal"));
+const UploadDocuments = lazy(() => import("./pages/UploadDocuments"));
+const Appointments = lazy(() => import("./pages/Appointments"));
+const Messages = lazy(() => import("./pages/Messages"));
+const Payments = lazy(() => import("./pages/Payments"));
+const MyProfile = lazy(() => import("./pages/MyProfile"));
+const MyCase = lazy(() => import("./pages/MyCase"));
+const Forms = lazy(() => import("./pages/Forms"));
+const Login = lazy(() => import("./pages/Login"));
+const Register = lazy(() => import("./pages/Register"));
+const ForgotPassword = lazy(() => import("./pages/ForgotPassword"));
+const AdminPanel = lazy(() => import("./pages/AdminPanel"));
+const MyDocuments = lazy(() => import("./pages/MyDocuments"));
+const UpdatePassword = lazy(() => import("./pages/UpdatePassword"));
 
 function App() {
   const [language, setLanguage] = useState("en");
@@ -41,6 +42,7 @@ function App() {
 
       <Header language={language} />
 
+      <Suspense fallback={null}>
       <Routes>
         <Route
           path="/"
@@ -182,6 +184,7 @@ function App() {
 />
 
       </Routes>
+      </Suspense>
       <WhatsAppButton />
       <Footer language={language} />
         </>
