@@ -2,6 +2,7 @@ export const publicServices = [
   {
     slug: "buy-sell",
     image: "/services/buy-sell.jpg",
+    imageAlt: { en: "A handover of house keys during a move", es: "Entrega de llaves durante una mudanza" },
     title: { en: "Buying & Selling", es: "Compra y Venta" },
     summary: {
       en: "Clear guidance for buyers and sellers navigating a New York real estate transaction.",
@@ -23,6 +24,7 @@ export const publicServices = [
   {
     slug: "mortgage-refinancing",
     image: "/services/mortgage.jpg",
+    imageAlt: { en: "People reviewing mortgage paperwork at a table", es: "Personas revisan documentos hipotecarios sobre una mesa" },
     title: { en: "Mortgage & Refinancing", es: "Hipoteca y Refinanciamiento" },
     summary: {
       en: "Educational support to help you explore mortgage and refinancing options.",
@@ -44,6 +46,7 @@ export const publicServices = [
   {
     slug: "foreclosure-assistance",
     image: "/services/foreclosure.jpg",
+    imageAlt: { en: "A homeowner reading housing documents", es: "Un propietario lee documentos de vivienda" },
     title: { en: "Foreclosure Assistance", es: "Asistencia Foreclosure" },
     summary: {
       en: "Understand your options and take the next appropriate step.",
@@ -65,6 +68,7 @@ export const publicServices = [
   {
     slug: "legal-documents",
     image: "/services/legal-documents.jpg",
+    imageAlt: { en: "People organizing paperwork around a table", es: "Personas organizan documentos alrededor de una mesa" },
     title: { en: "Legal & Document Support", es: "Apoyo Legal y Documentos" },
     summary: {
       en: "Practical help organizing documents and finding the right professional support.",
@@ -86,6 +90,7 @@ export const publicServices = [
   {
     slug: "investment-properties",
     image: "/services/investment.jpg",
+    imageAlt: { en: "Two people handing over keys outside a home", es: "Dos personas se entregan unas llaves frente a una casa" },
     title: { en: "Investment Properties", es: "Propiedades de Inversión" },
     summary: {
       en: "Practical guidance for evaluating residential real estate opportunities.",
@@ -107,6 +112,7 @@ export const publicServices = [
   {
     slug: "credit-finance",
     image: "/services/credit-finance.jpg",
+    imageAlt: { en: "A person reviewing financial records at a desk", es: "Una persona revisa documentos financieros en un escritorio" },
     title: { en: "Credit & Financial Guidance", es: "Guía de Crédito y Finanzas" },
     summary: {
       en: "General educational guidance to help you prepare for housing-related financial conversations.",

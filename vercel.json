@@ -1,8 +1,24 @@
 {
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "unitedhomeservicesny.com" }],
+      "destination": "https://www.unitedhomeservicesny.com/:path*",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/:section(client-portal|appointments|messages|payments|profile|forms|login|register|forgot-password|update-password|upload-documents|admin-panel|my-documents|private)/:rest*",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }]
+    }
+  ],
   "rewrites": [
     {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "source": "/:section(client-portal|appointments|messages|payments|profile|forms|login|register|forgot-password|update-password|upload-documents|admin-panel|my-documents)/:rest*",
+      "destination": "/private"
     }
   ]
 }

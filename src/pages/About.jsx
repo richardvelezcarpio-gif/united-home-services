@@ -16,7 +16,7 @@ export default function About({ language }) {
             <p className="text-lg text-gray-300 leading-relaxed mt-5">{isES ? "Ayudamos a personas y familias en New York con soluciones relacionadas con bienes raíces y servicios del hogar." : "We help people and families in New York with real estate and home-related solutions."}</p>
             <p className="inline-flex items-center gap-2 text-yellow-400 font-bold mt-6"><MapPin size={20} />1510 Gates Ave, Brooklyn, NY</p>
           </div>
-          <img src="/ciudad.jpg" alt="New York City" className="w-full h-72 sm:h-96 object-cover rounded-xl border border-yellow-500/60" />
+          <img src="/ciudad-1280.webp" srcSet="/ciudad-640.webp 640w, /ciudad-1280.webp 1280w" sizes="(min-width: 1024px) 50vw, 100vw" width={1280} height={854} alt={isES ? "Horizonte de Nueva York junto al agua al anochecer" : "New York skyline along the waterfront at dusk"} fetchPriority="high" className="w-full h-72 sm:h-96 object-cover rounded-xl border border-yellow-500/60" />
         </div>
       </section>
 

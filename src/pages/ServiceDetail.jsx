@@ -29,7 +29,7 @@ export default function ServiceDetail({ language }) {
             </div>
           </div>
         </div>
-        <img src={service.image} alt={isES ? service.title.es : service.title.en} className="w-full h-80 lg:h-full min-h-[440px] object-cover" />
+        <img src={service.image} alt={service.imageAlt[language]} fetchPriority="high" className="w-full h-80 lg:h-full min-h-[440px] object-cover" />
       </section>
 
       <section className="py-16 sm:py-20">
@@ -50,7 +50,7 @@ export default function ServiceDetail({ language }) {
 
       <section className="bg-black text-white py-16 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <p className="text-yellow-400 font-bold uppercase tracking-[0.2em] text-sm text-center">{isES ? "Qué esperar" : "What To Expect"}</p>
+          <h2 className="text-yellow-400 font-bold uppercase tracking-[0.2em] text-sm text-center">{isES ? "Qué esperar" : "What To Expect"}</h2>
           <div className="grid md:grid-cols-3 gap-5 mt-10">
             {steps.map((step, index) => <div key={step} className="border border-gray-700 rounded-xl p-6"><span className="h-10 w-10 rounded-full bg-yellow-500 text-black font-bold flex items-center justify-center">{index + 1}</span><h3 className="font-bold text-xl mt-5">{step}</h3></div>)}
           </div>

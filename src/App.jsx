@@ -3,6 +3,7 @@ import { Routes, Route } from "react-router-dom";
 
 import TopBar from "./components/TopBar";
 import Header from "./components/Header";
+import PageSeo from "./components/PageSeo";
 
 
 import Home from "./pages/Home";
@@ -35,6 +36,7 @@ function App() {
 
   return (
     <>
+      <PageSeo language={language} />
       <TopBar
         language={language}
         setLanguage={setLanguage}

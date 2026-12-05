@@ -22,7 +22,7 @@ export default function Header({ language }) {
     <header className="relative z-40 bg-black text-white border-b border-yellow-500">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
         <Link to="/" className="shrink-0" aria-label="United Home Services home">
-          <img src="/logo.png" alt="United Home Services" className="h-16 sm:h-20 w-auto" />
+          <img src="/logo-320.webp" width={320} height={320} alt="United Home Services" className="h-16 sm:h-20 w-auto" />
         </Link>
 
         <nav className="hidden lg:flex items-center gap-7" aria-label="Main navigation">

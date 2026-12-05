@@ -8,7 +8,7 @@ export default function Footer({ language }) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-14 pb-28 md:pb-14">
         <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-10">
           <div>
-            <img src="/logo.png" alt="United Home Services NY" className="w-36 h-auto mb-5" />
+            <img src="/logo-320.webp" width={320} height={320} alt="United Home Services NY" className="w-36 h-auto mb-5" />
             <p className="text-gray-300 leading-relaxed text-sm">{isES ? "Orientación clara y apoyo profesional para necesidades inmobiliarias y del hogar en New York." : "Clear guidance and professional support for real estate and home-related needs in New York."}</p>
           </div>
           <div>

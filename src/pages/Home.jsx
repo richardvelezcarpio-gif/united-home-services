@@ -39,7 +39,7 @@ export default function Home({ language }) {
   return (
     <main className="bg-white text-gray-950 pb-20 md:pb-0">
       <section className="relative min-h-[620px] flex items-center overflow-hidden border-b-4 border-yellow-500">
-        <img src="/house.jpg" alt="Home in New York" className="absolute inset-0 w-full h-full object-cover" />
+        <img src="/house-1024.webp" srcSet="/house-640.webp 640w, /house-1024.webp 1024w" sizes="100vw" width={1024} height={1536} fetchPriority="high" alt={isES ? "Fachada de una casa contemporánea al anochecer" : "Exterior of a contemporary house at dusk"} className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-r from-black via-black/85 to-black/25" />
         <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 py-20 sm:py-28">
           <div className="max-w-3xl text-white">
@@ -107,7 +107,7 @@ export default function Home({ language }) {
       <WhyChooseUs language={language} />
 
       <section className="grid lg:grid-cols-2 bg-stone-100">
-        <div className="min-h-[360px] lg:min-h-[480px]"><img src="/ciudad.jpg" alt="New York City" className="w-full h-full object-cover" /></div>
+        <div className="min-h-[360px] lg:min-h-[480px]"><img src="/ciudad-1280.webp" srcSet="/ciudad-640.webp 640w, /ciudad-1280.webp 1280w" sizes="(min-width: 1024px) 50vw, 100vw" width={1280} height={854} alt={isES ? "Horizonte de Nueva York junto al agua al anochecer" : "New York skyline along the waterfront at dusk"} loading="lazy" decoding="async" className="w-full h-full object-cover" /></div>
         <div className="px-4 sm:px-10 lg:px-16 py-14 lg:py-20 flex items-center">
           <div className="max-w-xl">
             <p className="text-yellow-700 font-bold uppercase tracking-[0.2em] text-sm">{isES ? "Servicio local" : "Local Service"}</p>

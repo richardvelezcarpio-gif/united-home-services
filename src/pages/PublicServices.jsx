@@ -3,10 +3,10 @@ import { ArrowRight, Phone } from "lucide-react";
 import { publicServices } from "../data/publicServices";
 
 const audiences = [
-  { image: "/services/families.jpg", en: "Families", es: "Familias", textEn: "Support for important home and real estate decisions.", textEs: "Apoyo para decisiones importantes del hogar y bienes raíces." },
-  { image: "/services/first-time-buyers.jpg", en: "First-Time Buyers", es: "Primeros Compradores", textEn: "Clear guidance while preparing for a first purchase.", textEs: "Orientación clara al prepararse para su primera compra." },
-  { image: "/services/investment.jpg", en: "Investors", es: "Inversionistas", textEn: "Organized support while evaluating property opportunities.", textEs: "Apoyo organizado al evaluar oportunidades inmobiliarias." },
-  { image: "/services/buy-sell.jpg", en: "Homeowners", es: "Propietarios", textEn: "Practical help understanding available next steps.", textEs: "Ayuda práctica para entender próximos pasos disponibles." },
+  { image: "/services/families.jpg", imageAlt: { en: "A family together at home", es: "Una familia reunida en casa" }, en: "Families", es: "Familias", textEn: "Support for important home and real estate decisions.", textEs: "Apoyo para decisiones importantes del hogar y bienes raíces." },
+  { image: "/services/first-time-buyers.jpg", imageAlt: { en: "A couple holding their new house keys", es: "Una pareja sostiene las llaves de su casa" }, en: "First-Time Buyers", es: "Primeros Compradores", textEn: "Clear guidance while preparing for a first purchase.", textEs: "Orientación clara al prepararse para su primera compra." },
+  { image: "/services/investment.jpg", imageAlt: { en: "Two people handing over keys outside a home", es: "Dos personas se entregan unas llaves frente a una casa" }, en: "Investors", es: "Inversionistas", textEn: "Organized support while evaluating property opportunities.", textEs: "Apoyo organizado al evaluar oportunidades inmobiliarias." },
+  { image: "/services/buy-sell.jpg", imageAlt: { en: "A handover of house keys during a move", es: "Entrega de llaves durante una mudanza" }, en: "Homeowners", es: "Propietarios", textEn: "Practical help understanding available next steps.", textEs: "Ayuda práctica para entender próximos pasos disponibles." },
 ];
 
 export default function PublicServices({ language }) {
@@ -15,7 +15,7 @@ export default function PublicServices({ language }) {
   return (
     <main className="bg-white text-gray-950">
       <section className="relative overflow-hidden border-b-4 border-yellow-500">
-        <img src="/house.jpg" alt="New York home" className="absolute inset-0 h-full w-full object-cover" />
+        <img src="/house-1024.webp" srcSet="/house-640.webp 640w, /house-1024.webp 1024w" sizes="100vw" width={1024} height={1536} fetchPriority="high" alt={isES ? "Fachada de una casa contemporánea al anochecer" : "Exterior of a contemporary house at dusk"} className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-r from-black via-black/85 to-black/30" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 py-20 sm:py-28 text-white">
           <p className="text-yellow-400 font-bold uppercase tracking-[0.2em] text-sm">United Home Services NY</p>
@@ -37,7 +37,7 @@ export default function PublicServices({ language }) {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {publicServices.map((service) => (
               <article key={service.slug} className="overflow-hidden rounded-xl border border-yellow-500/60 bg-neutral-950 flex flex-col">
-                <img src={service.image} alt={isES ? service.title.es : service.title.en} className="w-full h-40 object-cover" />
+                <img src={service.image} alt={service.imageAlt[language]} loading="lazy" decoding="async" className="w-full h-40 object-cover" />
                 <div className="p-6 flex flex-col flex-1">
                   <h3 className="text-xl font-bold text-yellow-400">{isES ? service.title.es : service.title.en}</h3>
                   <p className="text-gray-300 leading-relaxed mt-3 flex-1">{isES ? service.summary.es : service.summary.en}</p>
@@ -58,7 +58,7 @@ export default function PublicServices({ language }) {
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {audiences.map((audience) => (
               <article key={audience.en} className="rounded-xl overflow-hidden border border-gray-200 shadow-sm bg-white">
-                <img src={audience.image} alt={isES ? audience.es : audience.en} className="w-full h-40 object-cover" />
+                <img src={audience.image} alt={audience.imageAlt[language]} loading="lazy" decoding="async" className="w-full h-40 object-cover" />
                 <div className="p-5 text-center">
                   <h3 className="text-xl font-bold">{isES ? audience.es : audience.en}</h3>
                   <p className="text-gray-600 text-sm leading-relaxed mt-2">{isES ? audience.textEs : audience.textEn}</p>
