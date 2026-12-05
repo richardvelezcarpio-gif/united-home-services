@@ -1,6 +1,6 @@
 import { Clock3, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 
-const whatsappUrl = "https://wa.me/13472344706?text=Hello%2C%20I%E2%80%99m%20interested%20in%20learning%20more%20about%20United%20Home%20Services.";
+const whatsappUrl = "https://wa.me/13473133248?text=Hello%2C%20I%E2%80%99m%20interested%20in%20learning%20more%20about%20United%20Home%20Services.";
 
 export default function Contact({ language }) {
   const isES = language === "es";
@@ -10,7 +10,7 @@ export default function Contact({ language }) {
     const data = new FormData(event.currentTarget);
     const subject = encodeURIComponent(`United Home Services request from ${data.get("name")}`);
     const body = encodeURIComponent(`Full Name: ${data.get("name")}\nPhone: ${data.get("phone")}\nEmail: ${data.get("email")}\nHelp with: ${data.get("service")}\n\nMessage:\n${data.get("message")}`);
-    window.location.assign(`mailto:info@unitedhomeservicesny.com?subject=${subject}&body=${body}`);
+    window.location.assign(`mailto:unitedhomeservicesny@gmail.com?subject=${subject}&body=${body}`);
   }
 
   return (
@@ -21,7 +21,7 @@ export default function Contact({ language }) {
 
       <section className="max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-20 grid lg:grid-cols-[0.85fr_1.15fr] gap-10">
         <div className="space-y-6">
-          <div className="bg-white rounded-xl border border-gray-200 p-7 shadow-sm"><h2 className="text-2xl font-bold">United Home Services NY</h2><ul className="space-y-5 mt-6 text-gray-700"><li className="flex gap-3"><MapPin className="text-yellow-600 shrink-0" /><span>1510 Gates Ave<br />Brooklyn, NY</span></li><li className="flex gap-3"><Phone className="text-yellow-600 shrink-0" /><a href="tel:3472344706">347-234-4706</a></li><li className="flex gap-3"><Mail className="text-yellow-600 shrink-0" /><a href="mailto:info@unitedhomeservicesny.com" className="break-all">info@unitedhomeservicesny.com</a></li></ul><div className="grid sm:grid-cols-2 gap-3 mt-7"><a href="tel:3472344706" className="bg-black text-white rounded-md px-5 py-3 font-bold inline-flex items-center justify-center gap-2"><Phone size={18} />{isES ? "Llamar ahora" : "Call Now"}</a><a href={whatsappUrl} target="_blank" rel="noreferrer" className="bg-[#25D366] text-white rounded-md px-5 py-3 font-bold inline-flex items-center justify-center gap-2"><MessageCircle size={18} />WhatsApp</a></div></div>
+          <div className="bg-white rounded-xl border border-gray-200 p-7 shadow-sm"><h2 className="text-2xl font-bold">United Home Services NY</h2><ul className="space-y-5 mt-6 text-gray-700"><li className="flex gap-3"><MapPin className="text-yellow-600 shrink-0" /><span>1510 Gates Ave<br />Brooklyn, NY</span></li><li className="flex gap-3"><Phone className="text-yellow-600 shrink-0" /><a href="tel:3473133248">347-313-3248</a></li><li className="flex gap-3"><Mail className="text-yellow-600 shrink-0" /><a href="mailto:unitedhomeservicesny@gmail.com" className="break-all">unitedhomeservicesny@gmail.com</a></li></ul><div className="grid sm:grid-cols-2 gap-3 mt-7"><a href="tel:3473133248" className="bg-black text-white rounded-md px-5 py-3 font-bold inline-flex items-center justify-center gap-2"><Phone size={18} />{isES ? "Llamar ahora" : "Call Now"}</a><a href={whatsappUrl} target="_blank" rel="noreferrer" className="bg-[#25D366] text-white rounded-md px-5 py-3 font-bold inline-flex items-center justify-center gap-2"><MessageCircle size={18} />WhatsApp</a></div></div>
           <div className="bg-white rounded-xl border border-gray-200 p-7"><h2 className="text-xl font-bold flex items-center gap-2"><Clock3 className="text-yellow-600" />{isES ? "Horario" : "Hours"}</h2><dl className="grid grid-cols-2 gap-y-3 mt-5 text-gray-700"><dt>{isES ? "Lunes–Viernes" : "Monday–Friday"}</dt><dd className="text-right">9:00 AM–6:00 PM</dd><dt>{isES ? "Sábado" : "Saturday"}</dt><dd className="text-right">10:00 AM–3:00 PM</dd><dt>{isES ? "Domingo" : "Sunday"}</dt><dd className="text-right">{isES ? "Con cita" : "By appointment"}</dd></dl></div>
         </div>
 

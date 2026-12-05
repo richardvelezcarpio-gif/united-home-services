@@ -11,8 +11,8 @@ export default function TopBar({ language, setLanguage }) {
         </p>
 
         <div className="flex items-center gap-4 ml-auto">
-          <a href="tel:3472344706" className="hover:text-yellow-400">
-            347-234-4706
+          <a href="tel:3473133248" className="hover:text-yellow-400">
+            347-313-3248
           </a>
 
           <LanguageSwitcher language={language} setLanguage={setLanguage} />

@@ -41,7 +41,7 @@ export default function Header({ language }) {
             {isES ? "ESTIMADO GRATIS" : "FREE ESTIMATE"}
           </Link>
           <a
-            href="tel:3472344706"
+            href="tel:3473133248"
             className="lg:hidden inline-flex h-11 w-11 items-center justify-center rounded-md border border-yellow-500 text-yellow-400"
             aria-label={isES ? "Llamar ahora" : "Call now"}
           >

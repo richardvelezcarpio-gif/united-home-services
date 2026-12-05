@@ -35,7 +35,7 @@ export default function About({ language }) {
       </section>
 
       <section className="bg-yellow-500 py-14">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col lg:flex-row lg:items-center justify-between gap-7"><h2 className="text-3xl sm:text-4xl font-bold">{isES ? "¿Necesita ayuda con su próximo paso?" : "Need Help With Your Next Step?"}</h2><div className="flex flex-col sm:flex-row gap-3"><Link to="/contact" className="bg-black text-white rounded-md px-7 py-4 font-bold text-center">{isES ? "Contactarnos" : "Contact Us"}</Link><a href="tel:3472344706" className="border-2 border-black rounded-md px-7 py-4 font-bold inline-flex justify-center items-center gap-2"><Phone size={18} />347-234-4706</a></div></div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col lg:flex-row lg:items-center justify-between gap-7"><h2 className="text-3xl sm:text-4xl font-bold">{isES ? "¿Necesita ayuda con su próximo paso?" : "Need Help With Your Next Step?"}</h2><div className="flex flex-col sm:flex-row gap-3"><Link to="/contact" className="bg-black text-white rounded-md px-7 py-4 font-bold text-center">{isES ? "Contactarnos" : "Contact Us"}</Link><a href="tel:3473133248" className="border-2 border-black rounded-md px-7 py-4 font-bold inline-flex justify-center items-center gap-2"><Phone size={18} />347-313-3248</a></div></div>
       </section>
     </main>
   );

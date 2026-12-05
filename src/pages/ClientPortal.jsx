@@ -466,7 +466,7 @@ useEffect(() => {
       </h3>
 
       <ul className="space-y-3 text-sm text-gray-300">
-        <li>347-234-4706</li>
+        <li>347-313-3248</li>
         <li>unitedhomeservicesny@gmail.com</li>
         <li>Brooklyn, NY 11237</li>
       </ul>

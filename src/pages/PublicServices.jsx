@@ -23,7 +23,7 @@ export default function PublicServices({ language }) {
           <p className="text-lg sm:text-xl text-gray-200 max-w-2xl mt-5">{isES ? "Información clara, apoyo personal y conexiones profesionales para sus necesidades inmobiliarias y del hogar." : "Clear information, personal support, and professional connections for your real estate and home-related needs."}</p>
           <div className="flex flex-col sm:flex-row gap-3 mt-8">
             <Link to="/contact" className="bg-yellow-500 text-black font-bold rounded-md px-7 py-4 text-center hover:bg-yellow-400">{isES ? "Solicitar información" : "Request Information"}</Link>
-            <a href="tel:3472344706" className="border-2 border-white rounded-md px-7 py-4 font-bold inline-flex items-center justify-center gap-2 hover:bg-white hover:text-black"><Phone size={19} />{isES ? "Llamar ahora" : "Call Now"}</a>
+            <a href="tel:3473133248" className="border-2 border-white rounded-md px-7 py-4 font-bold inline-flex items-center justify-center gap-2 hover:bg-white hover:text-black"><Phone size={19} />{isES ? "Llamar ahora" : "Call Now"}</a>
           </div>
         </div>
       </section>

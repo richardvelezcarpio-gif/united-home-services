@@ -50,7 +50,7 @@ export default function Home({ language }) {
               <Link to="/contact" className="inline-flex items-center justify-center gap-2 bg-yellow-500 text-black px-7 py-4 rounded-md font-bold hover:bg-yellow-400 transition-colors">
                 {isES ? "Obtenga un estimado gratis" : "Get a Free Estimate"}<ArrowRight size={19} />
               </Link>
-              <a href="tel:3472344706" className="inline-flex items-center justify-center gap-2 border-2 border-white text-white px-7 py-4 rounded-md font-bold hover:bg-white hover:text-black transition-colors">
+              <a href="tel:3473133248" className="inline-flex items-center justify-center gap-2 border-2 border-white text-white px-7 py-4 rounded-md font-bold hover:bg-white hover:text-black transition-colors">
                 <Phone size={19} />{isES ? "Llame ahora" : "Call Now"}
               </a>
             </div>
@@ -133,13 +133,13 @@ export default function Home({ language }) {
           <div><h2 className="text-3xl sm:text-5xl font-bold">{isES ? "¿Necesita ayuda con su hogar?" : "Need Help With Your Home?"}</h2><p className="text-lg mt-3">{isES ? "Cuéntenos qué necesita y conversemos sobre el próximo paso." : "Tell us what you need and let’s discuss the next step."}</p></div>
           <div className="flex flex-col sm:flex-row gap-3 shrink-0">
             <Link to="/contact" className="bg-black text-white px-7 py-4 rounded-md font-bold text-center hover:bg-gray-900">{isES ? "Estimado gratis" : "Get a Free Estimate"}</Link>
-            <a href="tel:3472344706" className="border-2 border-black text-black px-7 py-4 rounded-md font-bold text-center hover:bg-white">{isES ? "Llame ahora" : "Call Now"}</a>
+            <a href="tel:3473133248" className="border-2 border-black text-black px-7 py-4 rounded-md font-bold text-center hover:bg-white">{isES ? "Llame ahora" : "Call Now"}</a>
           </div>
         </div>
       </section>
 
       <div className="fixed md:hidden bottom-0 inset-x-0 z-50 bg-black border-t border-yellow-500 p-3 grid grid-cols-2 gap-3 shadow-2xl">
-        <a href="tel:3472344706" className="flex items-center justify-center gap-2 border border-yellow-500 text-yellow-400 rounded-md py-3 font-bold"><Phone size={18} />{isES ? "Llamar" : "Call Now"}</a>
+        <a href="tel:3473133248" className="flex items-center justify-center gap-2 border border-yellow-500 text-yellow-400 rounded-md py-3 font-bold"><Phone size={18} />{isES ? "Llamar" : "Call Now"}</a>
         <Link to="/contact" className="flex items-center justify-center bg-yellow-500 text-black rounded-md py-3 font-bold">{isES ? "Estimado" : "Get Estimate"}</Link>
       </div>
     </main>

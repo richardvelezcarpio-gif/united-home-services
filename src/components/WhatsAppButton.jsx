@@ -1,6 +1,6 @@
 import { useLocation } from "react-router-dom";
 
-const whatsappUrl = "https://wa.me/13472344706?text=Hello%2C%20I%E2%80%99m%20interested%20in%20learning%20more%20about%20United%20Home%20Services.";
+const whatsappUrl = "https://wa.me/13473133248?text=Hello%2C%20I%E2%80%99m%20interested%20in%20learning%20more%20about%20United%20Home%20Services.";
 
 export default function WhatsAppButton() {
   const { pathname } = useLocation();

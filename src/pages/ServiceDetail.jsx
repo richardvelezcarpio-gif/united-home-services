@@ -2,7 +2,7 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import { ArrowRight, Check, MapPin, MessageCircle, Phone } from "lucide-react";
 import { publicServices } from "../data/publicServices";
 
-const whatsappUrl = "https://wa.me/13472344706?text=Hello%2C%20I%E2%80%99m%20interested%20in%20learning%20more%20about%20United%20Home%20Services.";
+const whatsappUrl = "https://wa.me/13473133248?text=Hello%2C%20I%E2%80%99m%20interested%20in%20learning%20more%20about%20United%20Home%20Services.";
 
 export default function ServiceDetail({ language }) {
   const { serviceSlug } = useParams();
@@ -25,7 +25,7 @@ export default function ServiceDetail({ language }) {
             <p className="text-lg sm:text-xl text-gray-300 leading-relaxed mt-5">{isES ? service.summary.es : service.summary.en}</p>
             <div className="flex flex-col sm:flex-row gap-3 mt-8">
               <Link to="/contact" className="bg-yellow-500 text-black font-bold rounded-md px-7 py-4 text-center inline-flex items-center justify-center gap-2">{isES ? "Solicitar información" : "Request Information"}<ArrowRight size={18} /></Link>
-              <a href="tel:3472344706" className="border-2 border-white font-bold rounded-md px-7 py-4 inline-flex items-center justify-center gap-2"><Phone size={18} />{isES ? "Llamar ahora" : "Call Now"}</a>
+              <a href="tel:3473133248" className="border-2 border-white font-bold rounded-md px-7 py-4 inline-flex items-center justify-center gap-2"><Phone size={18} />{isES ? "Llamar ahora" : "Call Now"}</a>
             </div>
           </div>
         </div>
@@ -67,9 +67,9 @@ export default function ServiceDetail({ language }) {
 
       <section className="bg-yellow-500 py-14">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col lg:flex-row lg:items-center justify-between gap-7">
-          <div><h2 className="text-3xl sm:text-4xl font-bold">{isES ? "Hable con United Home Services" : "Talk With United Home Services"}</h2><p className="mt-2 text-lg">1510 Gates Ave, Brooklyn, NY · 347-234-4706</p></div>
+          <div><h2 className="text-3xl sm:text-4xl font-bold">{isES ? "Hable con United Home Services" : "Talk With United Home Services"}</h2><p className="mt-2 text-lg">1510 Gates Ave, Brooklyn, NY · 347-313-3248</p></div>
           <div className="flex flex-col sm:flex-row gap-3">
-            <a href="tel:3472344706" className="bg-black text-white font-bold rounded-md px-7 py-4 inline-flex justify-center items-center gap-2"><Phone size={18} />347-234-4706</a>
+            <a href="tel:3473133248" className="bg-black text-white font-bold rounded-md px-7 py-4 inline-flex justify-center items-center gap-2"><Phone size={18} />347-313-3248</a>
             <a href={whatsappUrl} target="_blank" rel="noreferrer" className="border-2 border-black text-black font-bold rounded-md px-7 py-4 inline-flex justify-center items-center gap-2"><MessageCircle size={18} />WhatsApp</a>
           </div>
         </div>

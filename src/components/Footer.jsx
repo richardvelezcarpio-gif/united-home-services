@@ -21,7 +21,7 @@ export default function Footer({ language }) {
           </div>
           <div>
             <h3 className="font-bold text-yellow-400 mb-4">{isES ? "Contacto" : "Contact"}</h3>
-            <ul className="space-y-3 text-gray-300 text-sm"><li><a href="tel:3472344706">347-234-4706</a></li><li><a href="mailto:info@unitedhomeservicesny.com" className="break-all">info@unitedhomeservicesny.com</a></li><li>1510 Gates Ave<br />Brooklyn, NY</li></ul>
+            <ul className="space-y-3 text-gray-300 text-sm"><li><a href="tel:3473133248">347-313-3248</a></li><li><a href="mailto:unitedhomeservicesny@gmail.com" className="break-all">unitedhomeservicesny@gmail.com</a></li><li>1510 Gates Ave<br />Brooklyn, NY</li></ul>
           </div>
           <div>
             <h3 className="font-bold text-yellow-400 mb-4">{isES ? "Horario" : "Hours"}</h3>
