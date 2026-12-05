@@ -11,6 +11,10 @@
   ],
   "headers": [
     {
+      "source": "/:path*",
+      "headers": [{ "key": "Referrer-Policy", "value": "strict-origin" }]
+    },
+    {
       "source": "/:section(client-portal|appointments|messages|payments|profile|forms|login|register|forgot-password|update-password|upload-documents|admin-panel|my-documents|private)/:rest*",
       "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }]
     }

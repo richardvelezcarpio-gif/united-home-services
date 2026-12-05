@@ -4,6 +4,7 @@ import { Routes, Route } from "react-router-dom";
 import TopBar from "./components/TopBar";
 import Header from "./components/Header";
 import PageSeo from "./components/PageSeo";
+import PublicAnalytics from "./components/PublicAnalytics";
 
 
 import Home from "./pages/Home";
@@ -37,6 +38,7 @@ function App() {
   return (
     <>
       <PageSeo language={language} />
+      <PublicAnalytics />
       <TopBar
         language={language}
         setLanguage={setLanguage}
