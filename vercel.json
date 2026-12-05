@@ -11,6 +11,10 @@
   ],
   "headers": [
     {
+      "source": "/",
+      "headers": [{ "key": "Referrer-Policy", "value": "strict-origin" }]
+    },
+    {
       "source": "/:path*",
       "headers": [{ "key": "Referrer-Policy", "value": "strict-origin" }]
     },
